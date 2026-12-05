@@ -1,0 +1,92 @@
+evidence_id,observation,kind,source_cluster_id,accreditation_or_limit,matrix_admission,source_url,source_note,assessment_as_of
+E01,Published quantum lattice results,published_result,lattice,Published theoretical advance,candidate,https://cirg.org/statements/1/,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E02,Published attack impractical at current standardized parameters,technical_assessment,lattice,Resource estimates not operational break,candidate,https://cirg.org/statements/1/,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E03,Incomplete lattice review,technical_assessment,lattice,Review limitations,candidate,https://cirg.org/statements/1/,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E04,Private AI disclosures to government,institutional_statement,briefings,Official acknowledgement,candidate,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E05,No immediate widespread threat assessed,institutional_statement,briefings,Does not exclude selective threat,candidate,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E06,Urgent migration guidance,policy,briefings,Announced recommendation,candidate,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E07,Reported smaller-ECC emphasis,interpretation,briefings,"Valsorda inference, prior policy confound",candidate,https://words.filippo.io/nsa-advisory/,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E08,Authentication and lifecycle migration,policy,briefings,Guidance,candidate,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E09,Industry coordination,institutional_statement,briefings,Shared source chain,candidate,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E10,Pre-existing NSA preferences,historical_baseline,prior_policy,Policy predates incident,context_only,,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E11,ML-KEM conventional trapdoor constraints,technical_analysis,schmieg,Conditional parameter-capacity argument,candidate,https://keymaterial.net/2025/11/27/ml-kem-mythbusting/,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E12,Reproducible Curve25519 parameters,historical_baseline,curve_provenance,Not proof of hardness,context_only,,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E13,No public proof of subversion in reviewed sources,absence,review_scope,Restricted disclosure limits inference,context_only,,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E14,No public independent witness recovery evidence,absence,review_scope,Not evidence of infeasibility,context_only,,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E15,Historical backdoor precedent,historical_baseline,historical,Prior plausibility only,context_only,,pqc-ach-strategic-consequences-review.pdf,2026-12-05
+E16,Drake alleges improved classical ECDLP attack,attributed_claim,drake,Supplied transcription; underlying result unverified,needs_review,https://x.com/drakefjustin/status/2128545577956782355,conversation (earlier ACH summary),2026-12-05
+E17,Drake identifies possible secp256k1 exposure,attributed_claim,drake,Conditional scope,needs_review,https://x.com/drakefjustin/status/2128545577956782355,conversation (earlier ACH summary),2026-12-05
+E18,Drake raises pairing-curve concern,attributed_claim,drake,Conditional scope,needs_review,https://x.com/drakefjustin/status/2128545577956782355,conversation (earlier ACH summary),2026-12-05
+E19,Drake does not establish attack complexity,qualification,drake,Unresolved,needs_review,https://x.com/drakefjustin/status/2128545577956782355,conversation (earlier ACH summary),2026-12-05
+E20,Drake speculates cube-root scaling,forecast,drake,Not measured,needs_review,https://x.com/drakefjustin/status/2128545577956782355,conversation (earlier ACH summary),2026-12-05
+E21,Drake recommends high-value custody mitigation,recommendation,drake,Not verified feasibility threshold,needs_review,https://x.com/drakefjustin/status/2128545577956782355,conversation (earlier ACH summary),2026-12-05
+E22,Drake earlier warnings,historical_baseline,drake,"Earlier warning, not proof",needs_review,https://x.com/drakefjustin/status/2128545577956782355,conversation (earlier ACH summary),2026-12-05
+E23,Hurst notes existing NSA curve preferences,technical_analysis,hurst,Overlaps E10,needs_review,https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/,conversation (earlier ACH summary),2026-12-05
+E24,UK NCSC retains priority migration timetable,policy,prior_policy,Different institutional timetable,needs_review,,conversation (earlier ACH summary),2026-12-05
+E25,Hurst discusses long migration delays,technical_analysis,hurst,Infrastructure constraints,needs_review,https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/,conversation (earlier ACH summary),2026-12-05
+E26,Supplier dependencies constrain migration,technical_analysis,hurst,Procurement and replacement latency,needs_review,https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/,conversation (earlier ACH summary),2026-12-05
+E27,Convergence in migration advice,derived,hurst,Not independent technical proof,needs_review,https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/,conversation (earlier ACH summary),2026-12-05
+E28,FT identifies OpenAI and Anthropic discoveries,sourced_report,ft,Reported research provenance,candidate,https://archive.ph/lZONx,ft-disclosure-ach-review.pdf,2026-12-05
+E29,FT reports published quantum results not trigger,sourced_report,ft,Against H1-only,candidate,https://archive.ph/lZONx,ft-disclosure-ach-review.pdf,2026-12-05
+E30,NCSC official confirms distinct valid discovery via FT,named_attribution,ft,Against H4-only,candidate,https://archive.ph/lZONx,ft-disclosure-ach-review.pdf,2026-12-05
+E31,RSA-2048 reportedly not compromised,sourced_report,ft,Does not establish no margin loss,candidate,https://archive.ph/lZONx,ft-disclosure-ach-review.pdf,2026-12-05
+E32,NSA reportedly briefed NCSC,sourced_report,ft,Source dependence,candidate,https://archive.ph/lZONx,ft-disclosure-ach-review.pdf,2026-12-05
+E33,Industry signatories reportedly briefed,sourced_report,ft,Source dependence,candidate,https://archive.ph/lZONx,ft-disclosure-ach-review.pdf,2026-12-05
+E34,Disclosure of vulnerability details potentially dangerous,sourced_report,ft,Ambiguous mechanism,candidate,https://archive.ph/lZONx,ft-disclosure-ach-review.pdf,2026-12-05
+E35,Suppliers reportedly request clarification,sourced_report,ft,Institutional uncertainty,candidate,https://archive.ph/lZONx,ft-disclosure-ach-review.pdf,2026-12-05
+E36,OpenAI reportedly restricts cryptographic research access,sourced_report,ft,Sensitive information management,candidate,https://archive.ph/lZONx,ft-disclosure-ach-review.pdf,2026-12-05
+E37,Prince recommends assuming RSA and ECC exposure,named_attribution,prince,Reported Reuters attribution; planning advice,candidate,,conversation (Dec 3 updates),2026-12-05
+E38,Allegedly deleted Prince statement about worse than RSA-2048,unverified_claim,prince,Primary authentication absent; excluded,excluded,,conversation (Dec 3 updates),2026-12-05
+E39,Prince advice broader than Drake claim,derived,prince,Comparison only,context_only,,conversation (Dec 3 updates),2026-12-05
+E40,Green longstanding study of classified cryptanalysis,historical_baseline,green,Public persona,context_only,https://blog.cryptographyengineering.com/top-posts/,conversation (Dec 3 updates),2026-12-05
+E41,Green prior work on trapdoors and unintended exploitation,historical_baseline,green,Public persona,context_only,https://blog.cryptographyengineering.com/top-posts/,conversation (Dec 3 updates),2026-12-05
+E42,Green prior anticipatory policy work,historical_baseline,green,Public persona,context_only,https://blog.cryptographyengineering.com/top-posts/,conversation (Dec 3 updates),2026-12-05
+E43,Continuity between interests and 2026 whitepaper,derived,green,Analytical inference,context_only,https://blog.cryptographyengineering.com/top-posts/,conversation (Dec 3 updates),2026-12-05
+E44,Whitepaper possibly visible portion of preparatory programme,hypothesis_lead,green,Not confirmed commissioning,context_only,https://blog.cryptographyengineering.com/top-posts/,conversation (Dec 3 updates),2026-12-05
+E45,Schneier questions safety of less scrutinized PQC,expert_assessment,schneier,Methodological concern,candidate,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,conversation (Dec 3 updates),2026-12-05
+E46,Schneier infers weakened ECC from NSA guidance,interpretation,schneier,Derivative of public policy,candidate,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,conversation (Dec 3 updates),2026-12-05
+E47,Schneier reports trusted source says P-256 broken,attributed_claim,schneier,"Attributed report, no proof",candidate,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,conversation (Dec 3 updates),2026-12-05
+E48,Schneier distinguishes mathematical from operational break,qualification,schneier,Not practical demonstration,context_only,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,conversation (Dec 3 updates),2026-12-05
+E49,Schneier successive edits show expressed assessment changes,derived,schneier,Exact edit times unknown,context_only,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,conversation (Dec 3 updates),2026-12-05
+E50,Late-November P=BQP rumors circulate,rumor,shkreli,Underlying theorem unverified,candidate,,p-bqp-evidence-review.md,2026-12-05
+E51,Shkreli alleges OpenAI proved P=BQP,unverified_claim,shkreli,Screenshot; later denial,candidate,,p-bqp-evidence-review.md,2026-12-05
+E52,Alleged intelligence-community disclosure,unverified_claim,shkreli,Original attribution unresolved,candidate,,p-bqp-evidence-review.md,2026-12-05
+E53,Alleged algorithm galactic,unverified_claim,shkreli,Technical characterization,candidate,,p-bqp-evidence-review.md,2026-12-05
+E54,Practical maturation anticipated,forecast,shkreli,Unverified forecast,context_only,,p-bqp-evidence-review.md,2026-12-05
+E55,NSA/NIST actions attributed to theorem,unverified_claim,shkreli,Causal interpretation,candidate,,p-bqp-evidence-review.md,2026-12-05
+E56,Shkreli alleges practical P-256 break,unverified_claim,shkreli,Screenshot; not demonstration,candidate,,conversation (Dec 4 practical-break update),2026-12-05
+E57,Practical claim follows foundational claim,derived,shkreli,Same reporting cluster,context_only,,conversation (Dec 4 practical-break update),2026-12-05
+E58,Schneier report does not establish practical exploitation,qualification,schneier,Derived distinction,context_only,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,conversation (Dec 4 practical-break update),2026-12-05
+E59,Reported Chrome P-256 CA trust policy,policy,chrome,See E68; duplicate observation,excluded,,conversation (Dec 4 practical-break update),2026-12-05
+E60,Hypothesis of historical NSA possession,hypothesis_lead,historical,No proof of prior possession,context_only,,conversation (Dec 4 practical-break update),2026-12-05
+E61,Depue reports senior OpenAI sources deny proof,unverified_claim,denial,Screenshot authentication pending,candidate,,p-bqp-denial-alternative-review.md,2026-12-05
+E62,Roberts confirms absence of result,unverified_claim,denial,Screenshot authentication pending,candidate,,p-bqp-denial-alternative-review.md,2026-12-05
+E63,Denial targets original foundational claim,derived,denial,Comparison,context_only,,p-bqp-denial-alternative-review.md,2026-12-05
+E64,Aaronson identified missing proof obligations before denial,technical_analysis,aaronson,"Comments 74 and 77, Dec 3",candidate,https://scottaaronson.blog/?p=10430,p-bqp-denial-alternative-review.md,2026-12-05
+E65,Shkreli reporting reliability requires reassessment,derived,denial,Source reliability judgment,context_only,,p-bqp-denial-alternative-review.md,2026-12-05
+E66,Mozilla identifies substantial classical cryptanalytic progress,institutional_assessment,mozilla,"Institutional understanding, not proof",candidate,,pqc-mls-mds-review.md,2026-12-05
+E67,Mozilla assumes selective state-level feasibility for defense,planning_assumption,mozilla,Not demonstrated attack,candidate,,pqc-mls-mds-review.md,2026-12-05
+E68,Chrome announces March 15 2027 P-256 CA distrust deadline,policy,chrome,Prospective; primary URL outstanding,candidate,,pqc-mls-mds-review.md,2026-12-05
+E69,Mozilla promotes P-384 classical fallback,policy,mozilla,Reported engineering preference,candidate,,pqc-mls-mds-review.md,2026-12-05
+E70,FT reports government-requested research restrictions,sourced_report,ft,Not freshly checked,candidate,https://archive.ph/lZONx,pqc-mls-mds-review.md,2026-12-05
+E71,Social mirrors reproduce denial screenshot,reproduction,denial,Not independent authentication,excluded,,pqc-mls-mds-review.md,2026-12-05
+E72,Bruckhoff initial RSA-centric threat assessment,attributed_claim,bruckhoff,Supplied text,candidate,https://x.com/franzbruckhoff/status/2126472666718613584,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E73,Bruckhoff recommends ECC instead of RSA,recommendation,bruckhoff,Supplied text,context_only,https://x.com/franzbruckhoff/status/2126472666718613584,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E74,Bruckhoff says precautions not personally implemented,self_report,bruckhoff,No realized cost established,candidate,https://x.com/franzbruckhoff/status/2126472666718613584,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E75,Intermediate report of increased RSA confidence,unverified_claim,bruckhoff,Provisional secondary reconstruction,candidate,https://x.com/franzbruckhoff/status/2128452499006751053,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E76,Intermediate expansion to ECC and DH,unverified_claim,bruckhoff,Provisional secondary reconstruction,candidate,https://x.com/franzbruckhoff/status/2128452499006751053,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E77,Intermediate RSA concern persists despite ECC evidence,derived,bruckhoff,Depends on E75/E76,context_only,https://x.com/franzbruckhoff/status/2128452499006751053,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E78,Bruckhoff reports receiving information after meeting,self_report,bruckhoff,Supplied Dec 5 text,candidate,https://x.com/franzbruckhoff/status/2129058407898300662,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E79,Bruckhoff alleges highly efficient ECDLP algorithm,attributed_claim,bruckhoff,No technical validation,candidate,https://x.com/franzbruckhoff/status/2129058407898300662,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E80,"Bruckhoff expects 256-bit ECC deprecation, no confirmed break",expert_assessment,bruckhoff,"Scope inference, not cross-curve demonstration",candidate,https://x.com/franzbruckhoff/status/2129058407898300662,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E81,Bruckhoff lacks strong belief in P=BQP,self_report,bruckhoff,Expressed belief,candidate,https://x.com/franzbruckhoff/status/2129058407898300662,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E82,RSA omitted from latest assessment,derived,bruckhoff,Not explicit retraction,context_only,https://x.com/franzbruckhoff/status/2129058407898300662,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E83,Nine Bitcoin developers prioritize PQ signatures,policy,bitcoin,Primary document identified in earlier review,candidate,https://www.dci.mit.edu/posts/cory-fields-signs-joint-statement-on-post-quantum-signature-prioritization,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E84,Draft Bitcoin proposals targeted end January 2027,milestone,bitcoin,Not adoption deadline,candidate,https://www.dci.mit.edu/posts/cory-fields-signs-joint-statement-on-post-quantum-signature-prioritization,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E85,Shkreli separates ECC and foundational stories,attributed_claim,shkreli,Revised statement reproduced,candidate,,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E86,ECC claim attributed to unnamed tech CEO,attributed_claim,shkreli,Source chain unresolved,candidate,,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E87,ECC attacks expected to become trivial,forecast,shkreli,No resource estimates,context_only,,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E88,P=BQP attributed to external OpenAI-affiliated mathematician,unverified_claim,shkreli,"Revised attribution, no proof",candidate,,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E89,Mathematician reportedly expects non-galactic algorithm,forecast,shkreli,No maturation basis,context_only,,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E90,Mark Chen reportedly denies OpenAI proved equality,named_attribution,denial,"Prior reporting, not freshly authenticated",candidate,,dec05-ecc-disclosure-review.md and conversation,2026-12-05
+E91,Revised attribution leaves original intelligence-disclosure claim unresolved,derived,shkreli,Analytical comparison,context_only,,dec05-ecc-disclosure-review.md and conversation,2026-12-05
